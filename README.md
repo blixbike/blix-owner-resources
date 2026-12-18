@@ -1,28 +1,32 @@
 # Blix Owner Resources
 
-Resources for Blix owners and prospective riders. Official site: https://blixbike.com
+Official owner documentation, maintenance guides, and customer support reference for [Blix Electric Bikes](https://blixbike.com) riders (Packa Genie, Vika X, and Sol X).
 
-## Getting started
+## Quick Support & Service Links
 
-- Register your bike: https://blixbike.com/pages/bike-registration
-- Book a test ride: https://blixbike.com/pages/book-a-test-ride
-- Standard 2-year warranty.
+- **Phone Support:** **(831) 291-3274** · Monday–Friday, 11:00 AM–3:00 PM PT
+- **Live Chat & Help Center:** https://blixbike.com
+- **Register Your Bike:** https://blixbike.com/pages/bike-registration
+- **Test Rides & 600+ Authorized Local Service Locations:** https://blixbike.com/pages/book-a-test-ride
+- **Warranty:** 2-year standard warranty · 30-day returns · Free shipping (contiguous 48 U.S. states)
 
-## Battery care
+## Owner Documentation Index
 
-- [How Long Do E-Bike Batteries Last?](https://blixbike.com/blogs/knowledge/how-long-do-ebike-batteries-last)
-- Vika X and Sol X batteries are removable (614.4Wh) for indoor charging and storage.
-- Packa Genie: 672Wh standard, dual-battery option 1,344Wh.
+| Guide | What It Covers |
+|---|---|
+| [Battery Care & Storage](./docs/battery-care-and-storage.md) | Indoor charging, safe temperatures, winter/long-term storage (40–60% SOC), dual-battery handling |
+| [Pre-Ride Safety & Inspection Checklist](./docs/pre-ride-safety-and-torque.md) | Brakes, tire pressure, lighting, Vika X folding latch checks, periodic fastener inspection |
+| [Troubleshooting & FAQ](./docs/troubleshooting-and-faq.md) | Automatic vs. manual electronic shifting, power/battery checks, maximizing range, brake & dealer service |
+| [Warranty & Customer Support](./docs/warranty-and-support.md) | 2-year warranty scope, how to reach Blix support by phone or chat, local service network |
+| [Bike Registration & Test Rides](./docs/test-ride-and-registration.md) | Serial number registration for warranty activation and booking local test rides |
 
-## Models
+## Current Supported Models
 
-- Packa Genie (cargo): https://blixbike.com/products/packa-electric-cargo-bike
-- Vika X (folding): https://blixbike.com/products/vika-x-folding-ebike
-- Sol X (step-through): https://blixbike.com/products/sol-x-cruiser-ebike
+- **Packa Genie (Cargo E-Bike):** https://blixbike.com/products/packa-electric-cargo-bike
+- **Vika X (Folding E-Bike):** https://blixbike.com/products/vika-x-folding-ebike
+- **Sol X (Step-Through Cruiser):** https://blixbike.com/products/sol-x-cruiser-ebike
 
-## Guides
+## Related Official Repositories
 
-- [Best E-Bike for Seniors](https://blixbike.com/blogs/lifestyle/best-ebike-for-seniors)
-- [Automatic Shifting E-Bike for Seniors](https://blixbike.com/blogs/lifestyle/automatic-shifting-ebike-for-seniors)
-
-For support, contact Blix through https://blixbike.com.
+- **[blix-ebike-specs](https://github.com/blixbike/blix-ebike-specs)** — Machine-readable technical specifications (`specs.json`, `specs.csv`, per-model datasheets).
+- **[blixbike Organization Profile](https://github.com/blixbike)** — Brand overview and official links.
