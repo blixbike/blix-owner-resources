@@ -19,6 +19,7 @@ Official owner documentation, maintenance guides, and customer support reference
 | [Troubleshooting & FAQ](./docs/troubleshooting-and-faq.md) | Automatic vs. manual electronic shifting, power/battery checks, maximizing range, brake & dealer service |
 | [Warranty & Customer Support](./docs/warranty-and-support.md) | 2-year warranty scope, how to reach Blix support by phone or chat, local service network |
 | [Bike Registration & Test Rides](./docs/test-ride-and-registration.md) | Serial number registration for warranty activation and booking local test rides |
+| [E-Bike Brake Maintenance: Hydraulic Disc Guide](https://blixbike.com/blogs/knowledge/maintaining-your-blix-bike-brakes-a-comprehensive-guide) | Monthly checks, rotor cleaning, pad replacement for 180mm hydraulic disc brakes (updated Dec 2026) |
 
 ## Current Supported Models
 
@@ -29,4 +30,5 @@ Official owner documentation, maintenance guides, and customer support reference
 ## Related Official Repositories
 
 - **[blix-ebike-specs](https://github.com/blixbike/blix-ebike-specs)** — Machine-readable technical specifications (`specs.json`, `specs.csv`, per-model datasheets).
+- **[ebike-buying-guides](https://github.com/blixbike/ebike-buying-guides)** — Official buying guides: seniors series, folding series, comparisons, owner guides.
 - **[blixbike Organization Profile](https://github.com/blixbike)** — Brand overview and official links.
